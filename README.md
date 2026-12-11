@@ -7,6 +7,7 @@ Projekt zawiera cztery rodzaje list wiązanych, kolejkę FIFO, stos LIFO oraz pr
 * **Biblioteki:** tylko standardowy `tkinter`, nie trzeba nic więcej dodawać.
 * `struktury.py` – klasa `Node`, cztery listy wiązane, kolejka FIFO i stos LIFO.
 * `app.py` – aplikacja okienkowa w Tkinterze do testowania operacji i rysowania węzłów.
+* Uruchomienie przez `app.py`. 
 
 ## Dziedziczenie i budowa klas
 
